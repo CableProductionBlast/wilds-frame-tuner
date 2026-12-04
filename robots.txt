@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cableproductionblast.github.io/wilds-frame-tuner/sitemap.xml
