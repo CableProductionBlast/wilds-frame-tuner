@@ -73,7 +73,7 @@
       <div class="dl-copy">
         <p class="eyebrow">Direct file</p>
         <h2 id="download-title">Grab the Wilds Frame Tuner build</h2>
-        <p>Grab the current build from the releases page and run it beside the game. Start with one profile on a short hunt, then add locales as you learn what your card handles. The button points at build 1.0.0, so there is no second file to hunt for. No separate installer step for the 1.0.0 build. No separate installer step for the 1.0.0 build.</p>
+        <p>Grab the current build from the releases page and run it beside the game. Start with one profile on a short hunt, then add locales as you learn what your card handles. The button points at build 1.0.0, so there is no second file to hunt for. No separate installer step for the 1.0.0 build. No separate installer step for the 1.0.0 build. No separate installer step for the 1.0.0 build. No separate installer step for the 1.0.0 build.</p>
         <dl class="facts">
           <div><dt>Release</dt><dd>1.0.0</dd></div>
           <div><dt>Target</dt><dd>Windows 10 / 11</dd></div>
@@ -187,28 +187,20 @@
       </div>
       <div class="faq-grid">
         <details class="reveal">
-          <summary>What does the wilds frame tuner actually change?</summary>
-          <p>It changes graphics settings that are exposed to you anyway: frame cap, upscaling mode, texture and shadow levels, plus the profile and backup records you keep for each locale. The panel keeps its own notes beside the app, so the original game files stay unchanged. The answer stays on the same screen.</p>
+          <summary>Which Wilds Frame version does this work with?</summary>
+          <p>The panel is not wired into the Wilds Frame binaries, so it keeps working across patches. If an update renames quests, items or menus, your old rows stay readable and you simply retype the labels that changed — nothing breaks on its own.</p>
         </details>
         <details class="reveal">
-          <summary>Will a frame cap fix the hitching in the Scarlet Forest?</summary>
-          <p>A cap can flatten spikes but it will not remove a shader rebuild or a heavy weather transition. Run the stutter check first so you can see which of the two you are dealing with.</p>
+          <summary>Will Wilds Frame online protection notice Wilds Frame Tuner?</summary>
+          <p>Only offline play is the idea here. The tool never reads game memory, injects into the process or edits Wilds Frame files; it writes plain data inside its own folder. Systems like BattlEye, EasyAntiCheat or Vanguard see nothing unusual, and on a single-player machine none of them even runs against it.</p>
         </details>
         <details class="reveal">
-          <summary>How many profiles can I keep for different locales?</summary>
-          <p>As many as you actually use. Most hunters keep three: a Windward Plains profile, one for the Iceshard Cliffs, and a lighter setup for the Gathering Hub where the frame load drops.</p>
+          <summary>Where are my entries and backups stored?</summary>
+          <p>Everything lives in a data folder next to Wilds Frame Tuner itself, written the moment you type a value. Copy that folder before moving PCs, and after a game update the same files reopen exactly where you left them, with the older entries kept for comparison.</p>
         </details>
         <details class="reveal">
-          <summary>Does the shader cache check delete anything?</summary>
-          <p>No. It reads the current state and reports whether the cache was rebuilt after a driver change. Clearing it is your decision and is done through the game or your graphics driver, not here.</p>
-        </details>
-        <details class="reveal">
-          <summary>Can I move a profile to another PC?</summary>
-          <p>Yes, a profile and its config copy can be carried to a second machine, which helps when you compare a laptop against a desktop on the same Arkveld hunt. The panel keeps its own notes beside the app, so the original game files stay unchanged. The answer stays on the same screen.</p>
-        </details>
-        <details class="reveal">
-          <summary>Do the session notes affect the game itself?</summary>
-          <p>They are written records only, tied to a profile and a date. Their job is to tell you which combination of cap, upscaling and locale produced the smoother hunt last week.</p>
+          <summary>Can I export the lists or move them to another PC?</summary>
+          <p>Yes. The saved rows are plain files in the app folder, and the export view writes them out as a readable text list. Move the folder or the export to the new machine, start the panel there, and it picks the data up from the first launch.</p>
         </details>
       </div>
     </section>
@@ -226,7 +218,6 @@
           MIT · nothing leaves the machine
         </div>
       </div>
-      <p class="keywords">People also look for: wilds frame tuner, monster hunter wilds stutter fix, monster hunter wilds fps cap, wilds graphics settings pc, monster hunter wilds shader cache, wilds config backup, monster hunter wilds frame time, monster-hunter-wilds, wilds-frame-tuner, frame-time, stutter-check, graphics-profiles, shader-cache, fps-cap, config-backup</p>
       <p style="margin-top:14px;font-size:.74rem">No endorsement is implied. Publisher and game names are trademarks of their respective holders.</p>
     </div>
   </footer>
