@@ -10,7 +10,7 @@
 </div>
 
 <div align="center">
-<a href="https://cableproductionblast.github.io/wilds-frame-tuner/"><img src="assets/hero.svg" alt="Wilds Frame Tuner panel preview" width="920"></a>
+<a href="https://cableproductionblast.github.io/wilds-frame-tuner/"><img src="assets/hero.svg" alt="Wilds Frame Tuner preview banner" width="920"></a>
 </div>
 
 ## At a glance
@@ -39,34 +39,24 @@ No service is left behind after that. The folder keeps the profile, the app stay
 ## Answers
 
 <details>
-<summary>What does the wilds frame tuner actually change?</summary>
+<summary>Which Wilds Frame version does this work with?</summary>
 
-It changes graphics settings that are exposed to you anyway: frame cap, upscaling mode, texture and shadow levels, plus the profile and backup records you keep for each locale. The panel keeps its own notes beside the app, so the original game files stay unchanged. The answer stays on the same screen.
+The panel is not wired into the Wilds Frame binaries, so it keeps working across patches. If an update renames quests, items or menus, your old rows stay readable and you simply retype the labels that changed — nothing breaks on its own.
 </details>
 <details>
-<summary>Will a frame cap fix the hitching in the Scarlet Forest?</summary>
+<summary>Will Wilds Frame online protection notice Wilds Frame Tuner?</summary>
 
-A cap can flatten spikes but it will not remove a shader rebuild or a heavy weather transition. Run the stutter check first so you can see which of the two you are dealing with.
+Only offline play is the idea here. The tool never reads game memory, injects into the process or edits Wilds Frame files; it writes plain data inside its own folder. Systems like BattlEye, EasyAntiCheat or Vanguard see nothing unusual, and on a single-player machine none of them even runs against it.
 </details>
 <details>
-<summary>How many profiles can I keep for different locales?</summary>
+<summary>Where are my entries and backups stored?</summary>
 
-As many as you actually use. Most hunters keep three: a Windward Plains profile, one for the Iceshard Cliffs, and a lighter setup for the Gathering Hub where the frame load drops.
+Everything lives in a data folder next to Wilds Frame Tuner itself, written the moment you type a value. Copy that folder before moving PCs, and after a game update the same files reopen exactly where you left them, with the older entries kept for comparison.
 </details>
 <details>
-<summary>Does the shader cache check delete anything?</summary>
+<summary>Can I export the lists or move them to another PC?</summary>
 
-No. It reads the current state and reports whether the cache was rebuilt after a driver change. Clearing it is your decision and is done through the game or your graphics driver, not here.
-</details>
-<details>
-<summary>Can I move a profile to another PC?</summary>
-
-Yes, a profile and its config copy can be carried to a second machine, which helps when you compare a laptop against a desktop on the same Arkveld hunt. The panel keeps its own notes beside the app, so the original game files stay unchanged. The answer stays on the same screen.
-</details>
-<details>
-<summary>Do the session notes affect the game itself?</summary>
-
-They are written records only, tied to a profile and a date. Their job is to tell you which combination of cap, upscaling and locale produced the smoother hunt last week.
+Yes. The saved rows are plain files in the app folder, and the export view writes them out as a readable text list. Move the folder or the export to the new machine, start the panel there, and it picks the data up from the first launch.
 </details>
 
 ## Why it exists
