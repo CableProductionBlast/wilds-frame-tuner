@@ -1,6 +1,6 @@
 # Security
 
-Monster Hunter Wilds Frame Tuner is a local, offline utility. It does not collect analytics and does not
+Wilds Frame Tuner is a local, offline utility. It does not collect analytics and does not
 send game data anywhere.
 
 ## Reporting
